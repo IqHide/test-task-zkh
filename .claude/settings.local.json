@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($response = Invoke-WebRequest -Uri \"http://showroom.eis24.me/c300/api/v4/test/meters/?limit=2&offset=0\" -UseBasicParsing; $response.Content)"
+    ]
+  }
+}
